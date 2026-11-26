@@ -1,0 +1,14 @@
+[
+  "cancel",
+  "catalog",
+  "claim",
+  "data",
+  "inspect",
+  "mounted",
+  "recall",
+  "release",
+  "restart",
+  "setup",
+  "tick",
+  "unmounted"
+]

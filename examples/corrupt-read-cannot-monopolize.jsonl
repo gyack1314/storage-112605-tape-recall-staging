@@ -1,0 +1,16 @@
+{"at":0,"kind":"setup","record":{"drives":["d"],"cache":8,"bypass":0}}
+{"at":1,"kind":"catalog","record":{"object":"one","rev":1,"tape":"a","position":4,"bytes":4,"checksum":"88d4266fd4e6338d13b845fcf289579d209c897823b9217da3e161936f031589"}}
+{"at":1,"kind":"catalog","record":{"object":"two","rev":1,"tape":"b","position":2,"bytes":4,"checksum":"17f488f768db8fbe7a408a9469203c61e03b5fe43214b95a00e7c0c52d2fd933"}}
+{"at":2,"kind":"recall","record":{"reader":"first","object":"one","rev":1}}
+{"at":3,"kind":"tick","record":{}}
+{"at":4,"kind":"mounted","record":{"drive":"d","tape":"a","generation":1,"result":"ok"}}
+{"at":5,"kind":"recall","record":{"reader":"second","object":"two","rev":1,"urgent":true}}
+{"at":6,"kind":"data","record":{"drive":"d","generation":1,"object":"one","rev":1,"bytes":4,"checksum":"88d4266fd4e6338d13b845fcf289579d209c897823b9217da3e161936f031589","text":"abcf"}}
+{"at":7,"kind":"claim","record":{"reader":"first"}}
+{"at":8,"kind":"tick","record":{}}
+{"at":9,"kind":"unmounted","record":{"drive":"d","generation":1}}
+{"at":9,"kind":"tick","record":{}}
+{"at":10,"kind":"mounted","record":{"drive":"d","tape":"b","generation":2,"result":"ok"}}
+{"at":11,"kind":"data","record":{"drive":"d","generation":2,"object":"two","rev":1,"bytes":4,"checksum":"17f488f768db8fbe7a408a9469203c61e03b5fe43214b95a00e7c0c52d2fd933","text":"wxyz"}}
+{"at":12,"kind":"claim","record":{"reader":"second"}}
+{"at":13,"kind":"inspect","record":{}}
